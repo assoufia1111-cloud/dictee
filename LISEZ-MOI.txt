@@ -1,0 +1,23 @@
+OBTENIR L'APK AVEC GITHUB (sans Android Studio)
+
+1. Creez un compte gratuit sur github.com, puis cliquez sur "New repository".
+   Donnez un nom (ex. dictee), laissez-le "Public" ou "Private", validez.
+2. Sur la page du depot, cliquez sur "uploading an existing file".
+3. Ouvrez le dossier decompresse dictee_android, selectionnez TOUT son contenu
+   (settings.gradle.kts, build.gradle.kts, app, .github, ...) et glissez-le
+   dans la page. Ne glissez pas le fichier .zip : GitHub ne le decompresse pas.
+4. Cliquez sur "Commit changes".
+5. Verifiez que le dossier .github/workflows/build.yml existe dans le depot.
+   S'il manque : "Add file" > "Create new file", tapez comme nom
+   .github/workflows/build.yml et collez le contenu du fichier build.yml.
+6. Onglet "Actions" : la construction demarre toute seule (3 a 6 minutes).
+   Une pastille verte = reussi.
+7. Cliquez sur la construction terminee, descendez a "Artifacts" et
+   telechargez "dictee-apk" (un zip contenant app-debug.apk).
+8. Envoyez app-debug.apk sur le telephone, ouvrez-le et autorisez
+   "Installer des applications inconnues" si Android le demande.
+
+DICTEE HORS LIGNE
+Sur le telephone : Reglages > Google > Parametres des applications Google >
+Recherche, Assistant et Voice > Voix > Reconnaissance vocale hors connexion,
+puis telechargez les langues voulues. Le chemin varie selon la marque.
